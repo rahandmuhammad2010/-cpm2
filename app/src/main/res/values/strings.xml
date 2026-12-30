@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">بازاڕی CPM2</string>
+    <string name="tagline">گەلەری و کڕین و فرۆشتنی ئۆتۆمبێل</string>
+    <string name="nav_gallery">گەلەری</string>
+    <string name="nav_market">بازاڕ</string>
+    <string name="nav_post">بڵاوکردنەوە</string>
+    <string name="nav_garage">گەراجەکەم</string>
+    <string name="local_mode_notice">پاشەکەوتی ناوخۆیی — داتاکان تەنها لەسەر ئەم مۆبایلە هەڵدەگیرێن</string>
+    <string name="copy_id_success">ناسنامەی یاری (ID) کۆپی کرا</string>
+    <string name="post_created_success">پۆستەکەت بە سەرکەوتوویی بڵاوکرایەوە</string>
+    <string name="offer_sent_success">داواکارییەکەت بە سەرکەوتوویی نێردرا</string>
+    <string name="cd_car_photo">وێنەی ئۆتۆمبێل</string>
+    <string name="cd_back">گەڕانەوە</string>
+    <string name="cd_like">بەدڵبوون</string>
+    <string name="cd_bookmark">پاشەکەوتکردن</string>
+    <string name="cd_share">هاوبەشکردن</string>
+    <string name="cd_copy_id">کۆپیکردنی ناسنامە</string>
+    <string name="cd_add_post">بڵاوکردنەوەی ئۆتۆمبێل</string>
+    <string name="cd_delete">سڕینەوە</string>
+    <string name="cd_search">گەڕان</string>
+    <string name="cd_clear">پاککردنەوە</string>
+    <string name="cd_edit_profile">دەستکاریکردنی پرۆفایل</string>
+    <string name="cd_send_comment">ناردنی سەرنج</string>
+</resources>

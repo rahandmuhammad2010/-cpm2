@@ -1,0 +1,6 @@
+{
+  "name": "بازاڕی CPM2",
+  "description": "گەلەری وێنەی ئۆتۆمبێل و بازاڕی کڕین و فرۆشتن تایبەت بە یاری Car Parking Multiplayer 2",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
